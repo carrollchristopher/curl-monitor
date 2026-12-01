@@ -115,11 +115,11 @@ Install a monitor with `$AlertsEnabled = $false` in the config block for a telem
 wizard, no alerts, no stored credential, and every poll, outage and slow period still recorded.
 
 <!-- telemetry:start -->
-Last 24 hours, measured to 2026-12-01 08:49 local.
+Last 24 hours, measured to 2026-12-01 16:22 local.
 
 | Endpoint | Polls | Available | p50 | p95 | Outages |
 |---|---:|---:|---:|---:|---:|
-| ENDPOINT-01 | 8774 | 0% | n/a | n/a | 0 |
+| ENDPOINT-01 | 3746 | 0% | n/a | n/a | 0 |
 <!-- telemetry:end -->
 
 ## Testing
